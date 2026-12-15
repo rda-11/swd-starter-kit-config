@@ -108,3 +108,5 @@ Activation signal **"Protection2"** on **OSSD 3 & 4** is used for indicating the
 The configured SLS and SDI zones corresponds to the following geometry:
 
 ![Protection zones](figs/idec-6.png)
+
+### Usage
